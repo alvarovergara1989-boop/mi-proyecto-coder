@@ -14,21 +14,17 @@
 
 /* ===== IMÁGENES ===== */
 img {
-    height: 450px;
-    width: 350px;
-}
-.fotoalvaro {
-    height: 600px;
-    width: auto;
+    width: 100%;
+    height: auto;
 }
 .logo {
-    height: 100px;
+    height: 80px;
     width: auto;
 }
 
 /* ===== MENÚ DE NAVEGACIÓN ===== */
 .menu-secciones {
-    font-size: 30px;
+    font-size: 18px;
     font-weight: 500;
     color: #59633F;
     font-family: 'Manrope', sans-serif;
@@ -36,50 +32,44 @@ img {
 
 /* ===== TÍTULOS ===== */
 h1 {
-    font-size: 70px;
+    font-size: 36px;
     font-weight: 600;
-    color:#59633F ;
+    color: #59633F;
     font-family: 'Manrope', sans-serif;
 }
 h2 {
-    font-size: 50px;
+    font-size: 26px;
     font-weight: 500;
     color: #C49A4A;
     font-family: 'Montserrat', sans-serif;
 }
 h3 {
-    font-size: 43px;
+    font-size: 22px;
     font-weight: 450;
     font-family: 'Montserrat', sans-serif;
 }
 
 /* ===== TEXTOS ===== */
 li {
-    font-size: 30px;
+    font-size: 18px;
     font-weight: 350;
     font-family: 'Montserrat', sans-serif;
 }
 p {
-    font-size: 30px;
+    font-size: 18px;
     font-weight: 300;
     font-family: 'Montserrat', sans-serif;
 }
 
-/* ===== GALERÍA ===== */
-    .imagen-instagram {
-    height: 400px;
-    width: 1200px;
-}
-
 /* ===== ENLACES ===== */
-    .enlace-instagram {
-    font-size: 30px;
+.enlace-instagram {
+    font-size: 18px;
     font-weight: 450;
     color: #333633;
     font-family: 'Montserrat', sans-serif;
 }
 .enlace-whatsapp {
-    font-size: 30px;
+    font-size: 18px;
     font-weight: 450;
     color: #333633;
     font-family: 'Montserrat', sans-serif;
@@ -88,25 +78,45 @@ p {
 /* ===== NAVBAR (FLEXBOX) ===== */
 header {
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
     align-items: center;
+    gap: 20px;
     padding: 20px;
 }
 nav ul {
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
-    gap: 30px;
+    gap: 15px;
     list-style: none;
 }
 
-/* ===== SECCIONES DE CONTENIDO (FLEXBOX + BOX MODEL) ===== */
+/* ===== GRID ===== */
 main {
-    display: flex;
-    align-items: center;
-    gap: 40px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
     padding: 20px;
 }
+
+.grilla-inicio {
+    grid-template-areas: "bienvenida" "mensaje";
+}
+.seccion-bienvenida {
+    grid-area: bienvenida;
+}
+.seccion-mensaje {
+    grid-area: mensaje;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* ===== SECCIONES DE CONTENIDO (FLEXBOX + BOX MODEL) ===== */
 section {
     display: flex;
     flex-direction: column;
@@ -122,4 +132,53 @@ article {
 }
 footer {
     padding: 20px;
+}
+
+/* ===== DESKTOP ===== */
+@media (min-width: 1024px) {
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    nav ul {
+        gap: 30px;
+    }
+
+    .menu-secciones {
+        font-size: 30px;
+    }
+    h1 {
+        font-size: 70px;
+    }
+    h2 {
+        font-size: 50px;
+    }
+    h3 {
+        font-size: 43px;
+    }
+    li {
+        font-size: 30px;
+    }
+    p {
+        font-size: 30px;
+    }
+    .enlace-instagram {
+        font-size: 30px;
+    }
+    .enlace-whatsapp {
+        font-size: 30px;
+    }
+
+    .grilla-inicio {
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas: "bienvenida mensaje";
+    }
+    .fotoalvaro {
+        width: 60%;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
 }
