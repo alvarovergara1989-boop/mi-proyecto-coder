@@ -1,0 +1,253 @@
+/* ===== FUENTES (GOOGLE FONTS) ===== */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== FONDO ===== */
+.fondo-pagina {
+    background-color: #c6f2b1;
+}
+
+/* ===== IMÁGENES ===== */
+img {
+    width: 100%;
+    height: auto;
+}
+.logo {
+    height: 80px;
+    width: auto;
+}
+
+/* ===== MENÚ DE NAVEGACIÓN ===== */
+.menu-secciones {
+    font-size: 18px;
+    font-weight: 500;
+    color: #59633F;
+    font-family: 'Manrope', sans-serif;
+}
+
+/* ===== TÍTULOS ===== */
+h1 {
+    font-size: 36px;
+    font-weight: 600;
+    color: #59633F;
+    font-family: 'Manrope', sans-serif;
+}
+h2 {
+    font-size: 26px;
+    font-weight: 500;
+    color: #C49A4A;
+    font-family: 'Montserrat', sans-serif;
+}
+h3 {
+    font-size: 22px;
+    font-weight: 450;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ===== TEXTOS ===== */
+li {
+    font-size: 18px;
+    font-weight: 350;
+    font-family: 'Montserrat', sans-serif;
+}
+p {
+    font-size: 18px;
+    font-weight: 300;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ===== ENLACES ===== */
+.enlace-instagram {
+    font-size: 18px;
+    font-weight: 450;
+    color: #333633;
+    font-family: 'Montserrat', sans-serif;
+}
+.enlace-whatsapp {
+    font-size: 18px;
+    font-weight: 450;
+    color: #333633;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ===== NAVBAR (BOOTSTRAP) ===== */
+header {
+    padding: 10px 20px;
+}
+.navbar-toggler {
+    border-color: #59633F;
+}
+
+/* ===== GRID ===== */
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.grilla-inicio {
+    grid-template-areas: "bienvenida" "mensaje" "galeria";
+}
+.seccion-bienvenida {
+    grid-area: bienvenida;
+}
+.seccion-mensaje {
+    grid-area: mensaje;
+}
+.seccion-galeria {
+    grid-area: galeria;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* ===== SECCIONES DE CONTENIDO (FLEXBOX + BOX MODEL) ===== */
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+article {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+footer {
+    padding: 20px;
+}
+
+/* ===== CAROUSEL ===== */
+.carousel {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.carousel-indicators [data-bs-target] {
+    background-color: #59633F;
+}
+
+/* ===== CARDS ===== */
+.tarjeta-galeria {
+    background-color: #c6f2b1;
+    border: 2px solid #59633F;
+}
+.boton-propio {
+    background-color: #59633F;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ===== ESTADOS (HOVER, FOCUS, ACTIVE) ===== */
+.menu-secciones {
+    transition: color 0.3s;
+}
+.menu-secciones:hover {
+    color: #C49A4A;
+}
+.menu-secciones:focus {
+    color: #C49A4A;
+}
+.menu-secciones:active {
+    color: #333633;
+}
+
+.enlace-instagram,
+.enlace-whatsapp {
+    transition: color 0.3s;
+}
+.enlace-instagram:hover,
+.enlace-whatsapp:hover {
+    color: #C49A4A;
+}
+.enlace-instagram:focus,
+.enlace-whatsapp:focus {
+    color: #C49A4A;
+}
+.enlace-instagram:active,
+.enlace-whatsapp:active {
+    color: #59633F;
+}
+
+.boton-propio {
+    transition: background-color 0.3s;
+}
+.boton-propio:hover {
+    background-color: #C49A4A;
+    color: white;
+}
+.boton-propio:focus {
+    background-color: #C49A4A;
+    color: white;
+}
+.boton-propio:active {
+    background-color: #333633;
+    color: white;
+}
+
+.tarjeta-galeria {
+    transition: transform 0.3s;
+}
+.tarjeta-galeria:hover {
+    transform: scale(1.03);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    transition: background-color 0.3s;
+}
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background-color: #59633F;
+}
+
+/* ===== DESKTOP ===== */
+@media (min-width: 1024px) {
+
+    .menu-secciones {
+        font-size: 30px;
+    }
+    h1 {
+        font-size: 70px;
+    }
+    h2 {
+        font-size: 50px;
+    }
+    h3 {
+        font-size: 43px;
+    }
+    li {
+        font-size: 30px;
+    }
+    p {
+        font-size: 30px;
+    }
+    .enlace-instagram {
+        font-size: 30px;
+    }
+    .enlace-whatsapp {
+        font-size: 30px;
+    }
+
+    .grilla-inicio {
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas: "bienvenida mensaje" "galeria galeria";
+    }
+    .fotoalvaro {
+        width: 60%;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
