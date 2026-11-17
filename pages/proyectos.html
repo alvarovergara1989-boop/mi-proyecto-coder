@@ -5,22 +5,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Galería</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="../styles/styles.css">
 </head>
 
 <body class="fondo-pagina">
     <header>
-        <figure>
-            <img src="../assets/logoalvarov.png" alt="logo de alvaro vergara" class="logo">
-        </figure>
-        <nav>
-            <ul>
-                <li><a href="../index.html" class="menu-secciones">Inicio</a></li>
-                <li><a href="../pages/sobre-mi.html" class="menu-secciones">Sobre mí</a></li>
-                <li><a href="../pages/proyectos.html" class="menu-secciones">Galería</a></li>
-                <li><a href="../pages/contacto.html" class="menu-secciones">Contacto</a></li>
-                <li><a href="../pages/servicios.html" class="menu-secciones">Servicios</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="../index.html">
+                    <img src="../assets/logoalvarov.png" alt="logo de alvaro vergara" class="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link menu-secciones" href="../index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link menu-secciones" href="../pages/sobre-mi.html">Sobre mí</a></li>
+                        <li class="nav-item"><a class="nav-link menu-secciones" href="../pages/proyectos.html">Galería</a></li>
+                        <li class="nav-item"><a class="nav-link menu-secciones" href="../pages/contacto.html">Contacto</a></li>
+                        <li class="nav-item"><a class="nav-link menu-secciones" href="../pages/servicios.html">Servicios</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
     <main>
@@ -28,12 +37,30 @@
             <article>
                 <h1>Galería</h1>
                 <h2>Algunas de las publicaciones de mi instagram</h2>
-                <figure class="galeria">
-                    <img src="../assets/captura4.png" class="imagen-instagram" alt="Captura de instagram">
-                    <img src="../assets/captura1.png" class="imagen-instagram" alt="Captura de instagram2">
-                    <img src="../assets/captura2.png" class="imagen-instagram" alt="Captura de instagram3">
-                    <figcaption>@AlvaroConsultorDeIA</figcaption>
-                </figure>
+                <div class="galeria">
+                    <div class="card tarjeta-galeria">
+                        <img src="../assets/captura4.png" class="card-img-top" alt="Captura de instagram">
+                        <div class="card-body">
+                            <p class="card-text">Publicación 1</p>
+                            <a href="https://www.instagram.com/alvaro.consultordeia/" class="btn boton-propio" target="_blank">Ver en Instagram</a>
+                        </div>
+                    </div>
+                    <div class="card tarjeta-galeria">
+                        <img src="../assets/captura1.png" class="card-img-top" alt="Captura de instagram2">
+                        <div class="card-body">
+                            <p class="card-text">Publicación 2</p>
+                            <a href="https://www.instagram.com/alvaro.consultordeia/" class="btn boton-propio" target="_blank">Ver en Instagram</a>
+                        </div>
+                    </div>
+                    <div class="card tarjeta-galeria">
+                        <img src="../assets/captura2.png" class="card-img-top" alt="Captura de instagram3">
+                        <div class="card-body">
+                            <p class="card-text">Publicación 3</p>
+                            <a href="https://www.instagram.com/alvaro.consultordeia/" class="btn boton-propio" target="_blank">Ver en Instagram</a>
+                        </div>
+                    </div>
+                </div>
+                <p>@AlvaroConsultorDeIA</p>
             </article>
         </section>
     </main>
@@ -46,6 +73,7 @@
             <p>Derechos reservados © 2026</p>
         </section>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>

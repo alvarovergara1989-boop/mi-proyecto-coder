@@ -75,21 +75,12 @@ p {
     font-family: 'Montserrat', sans-serif;
 }
 
-/* ===== NAVBAR (FLEXBOX) ===== */
+/* ===== NAVBAR (BOOTSTRAP) ===== */
 header {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-    padding: 20px;
+    padding: 10px 20px;
 }
-nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-    list-style: none;
+.navbar-toggler {
+    border-color: #59633F;
 }
 
 /* ===== GRID ===== */
@@ -101,13 +92,16 @@ main {
 }
 
 .grilla-inicio {
-    grid-template-areas: "bienvenida" "mensaje";
+    grid-template-areas: "bienvenida" "mensaje" "galeria";
 }
 .seccion-bienvenida {
     grid-area: bienvenida;
 }
 .seccion-mensaje {
     grid-area: mensaje;
+}
+.seccion-galeria {
+    grid-area: galeria;
 }
 
 .galeria {
@@ -134,16 +128,91 @@ footer {
     padding: 20px;
 }
 
+/* ===== CAROUSEL ===== */
+.carousel {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.carousel-indicators [data-bs-target] {
+    background-color: #59633F;
+}
+
+/* ===== CARDS ===== */
+.tarjeta-galeria {
+    background-color: #c6f2b1;
+    border: 2px solid #59633F;
+}
+.boton-propio {
+    background-color: #59633F;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ===== ESTADOS (HOVER, FOCUS, ACTIVE) ===== */
+.menu-secciones {
+    transition: color 0.3s;
+}
+.menu-secciones:hover {
+    color: #C49A4A;
+}
+.menu-secciones:focus {
+    color: #C49A4A;
+}
+.menu-secciones:active {
+    color: #333633;
+}
+
+.enlace-instagram,
+.enlace-whatsapp {
+    transition: color 0.3s;
+}
+.enlace-instagram:hover,
+.enlace-whatsapp:hover {
+    color: #C49A4A;
+}
+.enlace-instagram:focus,
+.enlace-whatsapp:focus {
+    color: #C49A4A;
+}
+.enlace-instagram:active,
+.enlace-whatsapp:active {
+    color: #59633F;
+}
+
+.boton-propio {
+    transition: background-color 0.3s;
+}
+.boton-propio:hover {
+    background-color: #C49A4A;
+    color: white;
+}
+.boton-propio:focus {
+    background-color: #C49A4A;
+    color: white;
+}
+.boton-propio:active {
+    background-color: #333633;
+    color: white;
+}
+
+.tarjeta-galeria {
+    transition: transform 0.3s;
+}
+.tarjeta-galeria:hover {
+    transform: scale(1.03);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    transition: background-color 0.3s;
+}
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background-color: #59633F;
+}
+
 /* ===== DESKTOP ===== */
 @media (min-width: 1024px) {
-
-    header {
-        flex-direction: row;
-        justify-content: space-between;
-    }
-    nav ul {
-        gap: 30px;
-    }
 
     .menu-secciones {
         font-size: 30px;
@@ -172,7 +241,7 @@ footer {
 
     .grilla-inicio {
         grid-template-columns: 2fr 1fr;
-        grid-template-areas: "bienvenida mensaje";
+        grid-template-areas: "bienvenida mensaje" "galeria galeria";
     }
     .fotoalvaro {
         width: 60%;
