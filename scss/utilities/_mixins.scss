@@ -1,0 +1,22 @@
+@use "variables" as *;
+
+// media query para tablet
+@mixin tablet {
+    @media (min-width: $tablet) {
+        @content;
+    }
+}
+
+// media query para desktop
+@mixin desktop {
+    @media (min-width: $desktop) {
+        @content;
+    }
+}
+
+// columna con flexbox
+@mixin flex-columna {
+    display: flex;
+    flex-direction: column;
+    gap: $espacio;
+}
