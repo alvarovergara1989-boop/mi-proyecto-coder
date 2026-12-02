@@ -1,0 +1,11 @@
+@use "../utilities/variables" as *;
+
+.tarjeta-galeria {
+    background-color: $color-fondo;
+    border: 2px solid $color-primario;
+    transition: transform $transicion;
+
+    &:hover {
+        transform: scale(1.03);
+    }
+}

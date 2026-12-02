@@ -1,0 +1,10 @@
+@use "../utilities/variables" as *;
+
+header {
+    padding: 10px $espacio;
+}
+
+.logo {
+    height: 80px;
+    width: auto;
+}
