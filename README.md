@@ -4,7 +4,7 @@ Sitio web personal que estoy haciendo en el curso de Desarrollo Web de Coderhous
 
 ## Sitio publicado
 
-Link: (aquí va el link de GitHub Pages)
+Link: [https://alvarovergara1989-boop.github.io/mi-proyecto-coder/]
 
 ## Páginas
 
