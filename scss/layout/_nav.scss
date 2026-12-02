@@ -7,23 +7,17 @@
 }
 
 .menu-secciones {
-    font-size: 18px;
+    @include tamano-texto(18px, 18px, 30px);
     font-weight: 500;
     color: $color-primario;
     font-family: $fuente-titulos;
-    transition: color $transicion;
+    @include transicion(color);
 
-    &:hover {
-        color: $color-secundario;
-    }
+    &:hover,
     &:focus {
-        color: $color-secundario;
+        @extend %texto-dorado;
     }
     &:active {
         color: $color-texto;
-    }
-
-    @include desktop {
-        font-size: 30px;
     }
 }

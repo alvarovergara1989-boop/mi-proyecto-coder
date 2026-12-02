@@ -14,6 +14,28 @@
     }
 }
 
+// mixin con parámetros: tamaño de texto en mobile, tablet y desktop
+@mixin tamano-texto($movil, $tableta, $escritorio) {
+    font-size: $movil;
+
+    @include tablet {
+        font-size: $tableta;
+    }
+    @include desktop {
+        font-size: $escritorio;
+    }
+}
+
+// mixin con parámetros: transición (el tiempo tiene un valor por defecto)
+@mixin transicion($propiedad, $tiempo: $transicion) {
+    transition: $propiedad $tiempo ease;
+}
+
+// placeholder para usar con @extend
+%texto-dorado {
+    color: $color-secundario;
+}
+
 // columna con flexbox
 @mixin flex-columna {
     display: flex;
