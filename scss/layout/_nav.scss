@@ -1,0 +1,29 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// ===== NAVBAR (BOOTSTRAP) =====
+.navbar-toggler {
+    border-color: $color-primario;
+}
+
+.menu-secciones {
+    font-size: 18px;
+    font-weight: 500;
+    color: $color-primario;
+    font-family: $fuente-titulos;
+    transition: color $transicion;
+
+    &:hover {
+        color: $color-secundario;
+    }
+    &:focus {
+        color: $color-secundario;
+    }
+    &:active {
+        color: $color-texto;
+    }
+
+    @include desktop {
+        font-size: 30px;
+    }
+}

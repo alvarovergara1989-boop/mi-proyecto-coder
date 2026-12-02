@@ -1,0 +1,68 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// ===== FUENTES (GOOGLE FONTS) =====
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+// ===== TÍTULOS =====
+h1 {
+    font-size: 36px;
+    font-weight: 600;
+    color: $color-primario;
+    font-family: $fuente-titulos;
+
+    @include tablet {
+        font-size: 50px;
+    }
+    @include desktop {
+        font-size: 70px;
+    }
+}
+h2 {
+    font-size: 26px;
+    font-weight: 500;
+    color: $color-secundario;
+    font-family: $fuente-textos;
+
+    @include tablet {
+        font-size: 36px;
+    }
+    @include desktop {
+        font-size: 50px;
+    }
+}
+h3 {
+    font-size: 22px;
+    font-weight: 450;
+    font-family: $fuente-textos;
+
+    @include desktop {
+        font-size: 43px;
+    }
+}
+
+// ===== TEXTOS =====
+li {
+    font-size: 18px;
+    font-weight: 350;
+    font-family: $fuente-textos;
+
+    @include tablet {
+        font-size: 22px;
+    }
+    @include desktop {
+        font-size: 30px;
+    }
+}
+p {
+    font-size: 18px;
+    font-weight: 300;
+    font-family: $fuente-textos;
+
+    @include tablet {
+        font-size: 22px;
+    }
+    @include desktop {
+        font-size: 30px;
+    }
+}

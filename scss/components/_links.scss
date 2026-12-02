@@ -1,0 +1,29 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// enlaces de instagram y whatsapp
+.enlace-instagram,
+.enlace-whatsapp {
+    font-size: 18px;
+    font-weight: 450;
+    color: $color-texto;
+    font-family: $fuente-textos;
+    transition: color $transicion;
+
+    &:hover {
+        color: $color-secundario;
+    }
+    &:focus {
+        color: $color-secundario;
+    }
+    &:active {
+        color: $color-primario;
+    }
+
+    @include tablet {
+        font-size: 22px;
+    }
+    @include desktop {
+        font-size: 30px;
+    }
+}

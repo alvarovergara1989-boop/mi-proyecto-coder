@@ -1,0 +1,18 @@
+@use "../utilities/variables" as *;
+
+.carousel {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.carousel-indicators [data-bs-target] {
+    background-color: $color-primario;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    transition: background-color $transicion;
+
+    &:hover {
+        background-color: $color-primario;
+    }
+}

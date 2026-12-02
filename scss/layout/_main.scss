@@ -1,0 +1,67 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// ===== GRID =====
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio;
+    padding: $espacio;
+}
+
+.grilla-inicio {
+    grid-template-areas: "bienvenida" "mensaje" "galeria";
+
+    @include desktop {
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas: "bienvenida mensaje" "galeria galeria";
+    }
+}
+.seccion-bienvenida {
+    grid-area: bienvenida;
+}
+.seccion-mensaje {
+    grid-area: mensaje;
+}
+.seccion-galeria {
+    grid-area: galeria;
+}
+
+.grilla-sobre-mi {
+    @include tablet {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio;
+
+    @include tablet {
+        grid-template-columns: 1fr 1fr;
+    }
+    @include desktop {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+.fotoalvaro {
+    max-width: 400px;
+
+    @include desktop {
+        width: 60%;
+    }
+}
+
+// ===== SECCIONES DE CONTENIDO (FLEXBOX + BOX MODEL) =====
+section {
+    @include flex-columna;
+    padding: $espacio;
+    margin-bottom: $espacio;
+}
+article {
+    @include flex-columna;
+    padding: $espacio;
+}

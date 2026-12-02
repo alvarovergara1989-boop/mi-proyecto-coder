@@ -1,0 +1,21 @@
+@use "../utilities/variables" as *;
+
+.boton-propio {
+    background-color: $color-primario;
+    color: $color-blanco;
+    font-family: $fuente-textos;
+    transition: background-color $transicion;
+
+    &:hover {
+        background-color: $color-secundario;
+        color: $color-blanco;
+    }
+    &:focus {
+        background-color: $color-secundario;
+        color: $color-blanco;
+    }
+    &:active {
+        background-color: $color-texto;
+        color: $color-blanco;
+    }
+}
