@@ -1,0 +1,285 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+h1 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #59633F;
+  font-family: "Manrope", sans-serif;
+}
+@media (min-width: 768px) {
+  h1 {
+    font-size: 50px;
+  }
+}
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 70px;
+  }
+}
+
+h2 {
+  font-size: 26px;
+  font-weight: 500;
+  color: #C49A4A;
+  font-family: "Montserrat", sans-serif;
+}
+@media (min-width: 768px) {
+  h2 {
+    font-size: 36px;
+  }
+}
+@media (min-width: 1024px) {
+  h2 {
+    font-size: 50px;
+  }
+}
+
+h3 {
+  font-size: 22px;
+  font-weight: 450;
+  font-family: "Montserrat", sans-serif;
+}
+@media (min-width: 1024px) {
+  h3 {
+    font-size: 43px;
+  }
+}
+
+li {
+  font-size: 18px;
+  font-weight: 350;
+  font-family: "Montserrat", sans-serif;
+}
+@media (min-width: 768px) {
+  li {
+    font-size: 22px;
+  }
+}
+@media (min-width: 1024px) {
+  li {
+    font-size: 30px;
+  }
+}
+
+p {
+  font-size: 18px;
+  font-weight: 300;
+  font-family: "Montserrat", sans-serif;
+}
+@media (min-width: 768px) {
+  p {
+    font-size: 22px;
+  }
+}
+@media (min-width: 1024px) {
+  p {
+    font-size: 30px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.fondo-pagina {
+  background-color: #c6f2b1;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+header {
+  padding: 10px 20px;
+}
+
+.logo {
+  height: 80px;
+  width: auto;
+}
+
+.navbar-toggler {
+  border-color: #59633F;
+}
+
+.menu-secciones {
+  font-size: 18px;
+  font-weight: 500;
+  color: #59633F;
+  font-family: "Manrope", sans-serif;
+  transition: color 0.3s;
+}
+.menu-secciones:hover {
+  color: #C49A4A;
+}
+.menu-secciones:focus {
+  color: #C49A4A;
+}
+.menu-secciones:active {
+  color: #333633;
+}
+@media (min-width: 1024px) {
+  .menu-secciones {
+    font-size: 30px;
+  }
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.grilla-inicio {
+  grid-template-areas: "bienvenida" "mensaje" "galeria";
+}
+@media (min-width: 1024px) {
+  .grilla-inicio {
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas: "bienvenida mensaje" "galeria galeria";
+  }
+}
+
+.seccion-bienvenida {
+  grid-area: bienvenida;
+}
+
+.seccion-mensaje {
+  grid-area: mensaje;
+}
+
+.seccion-galeria {
+  grid-area: galeria;
+}
+
+@media (min-width: 768px) {
+  .grilla-sobre-mi {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+@media (min-width: 768px) {
+  .galeria {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 1024px) {
+  .galeria {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.fotoalvaro {
+  max-width: 400px;
+}
+@media (min-width: 1024px) {
+  .fotoalvaro {
+    width: 60%;
+  }
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+footer {
+  padding: 20px;
+}
+
+.boton-propio {
+  background-color: #59633F;
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  transition: background-color 0.3s;
+}
+.boton-propio:hover {
+  background-color: #C49A4A;
+  color: white;
+}
+.boton-propio:focus {
+  background-color: #C49A4A;
+  color: white;
+}
+.boton-propio:active {
+  background-color: #333633;
+  color: white;
+}
+
+.tarjeta-galeria {
+  background-color: #c6f2b1;
+  border: 2px solid #59633F;
+  transition: transform 0.3s;
+}
+.tarjeta-galeria:hover {
+  transform: scale(1.03);
+}
+
+.carousel {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: #59633F;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  transition: background-color 0.3s;
+}
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  background-color: #59633F;
+}
+
+.enlace-instagram,
+.enlace-whatsapp {
+  font-size: 18px;
+  font-weight: 450;
+  color: #333633;
+  font-family: "Montserrat", sans-serif;
+  transition: color 0.3s;
+}
+.enlace-instagram:hover,
+.enlace-whatsapp:hover {
+  color: #C49A4A;
+}
+.enlace-instagram:focus,
+.enlace-whatsapp:focus {
+  color: #C49A4A;
+}
+.enlace-instagram:active,
+.enlace-whatsapp:active {
+  color: #59633F;
+}
+@media (min-width: 768px) {
+  .enlace-instagram,
+  .enlace-whatsapp {
+    font-size: 22px;
+  }
+}
+@media (min-width: 1024px) {
+  .enlace-instagram,
+  .enlace-whatsapp {
+    font-size: 30px;
+  }
+}
