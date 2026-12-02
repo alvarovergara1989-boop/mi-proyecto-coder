@@ -1,9 +1,22 @@
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+.enlace-instagram:hover, .enlace-instagram:focus,
+.enlace-whatsapp:hover,
+.enlace-whatsapp:focus, .menu-secciones:hover, .menu-secciones:focus {
+  color: #C49A4A;
+}
+
+@keyframes entrada-titulo {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 h1 {
   font-size: 36px;
-  font-weight: 600;
-  color: #59633F;
-  font-family: "Manrope", sans-serif;
 }
 @media (min-width: 768px) {
   h1 {
@@ -15,12 +28,15 @@ h1 {
     font-size: 70px;
   }
 }
+h1 {
+  font-weight: 600;
+  color: #59633F;
+  font-family: "Manrope", sans-serif;
+  animation: entrada-titulo 0.8s ease-out;
+}
 
 h2 {
   font-size: 26px;
-  font-weight: 500;
-  color: #C49A4A;
-  font-family: "Montserrat", sans-serif;
 }
 @media (min-width: 768px) {
   h2 {
@@ -32,22 +48,32 @@ h2 {
     font-size: 50px;
   }
 }
+h2 {
+  font-weight: 500;
+  color: #C49A4A;
+  font-family: "Montserrat", sans-serif;
+}
 
 h3 {
   font-size: 22px;
-  font-weight: 450;
-  font-family: "Montserrat", sans-serif;
+}
+@media (min-width: 768px) {
+  h3 {
+    font-size: 22px;
+  }
 }
 @media (min-width: 1024px) {
   h3 {
     font-size: 43px;
   }
 }
+h3 {
+  font-weight: 450;
+  font-family: "Montserrat", sans-serif;
+}
 
 li {
   font-size: 18px;
-  font-weight: 350;
-  font-family: "Montserrat", sans-serif;
 }
 @media (min-width: 768px) {
   li {
@@ -58,12 +84,14 @@ li {
   li {
     font-size: 30px;
   }
+}
+li {
+  font-weight: 350;
+  font-family: "Montserrat", sans-serif;
 }
 
 p {
   font-size: 18px;
-  font-weight: 300;
-  font-family: "Montserrat", sans-serif;
 }
 @media (min-width: 768px) {
   p {
@@ -74,6 +102,10 @@ p {
   p {
     font-size: 30px;
   }
+}
+p {
+  font-weight: 300;
+  font-family: "Montserrat", sans-serif;
 }
 
 * {
@@ -95,8 +127,13 @@ header {
 }
 
 .logo {
-  height: 80px;
+  height: 60px;
   width: auto;
+}
+@media (min-width: 768px) {
+  .logo {
+    height: 80px;
+  }
 }
 
 .navbar-toggler {
@@ -105,24 +142,25 @@ header {
 
 .menu-secciones {
   font-size: 18px;
-  font-weight: 500;
-  color: #59633F;
-  font-family: "Manrope", sans-serif;
-  transition: color 0.3s;
 }
-.menu-secciones:hover {
-  color: #C49A4A;
-}
-.menu-secciones:focus {
-  color: #C49A4A;
-}
-.menu-secciones:active {
-  color: #333633;
+@media (min-width: 768px) {
+  .menu-secciones {
+    font-size: 18px;
+  }
 }
 @media (min-width: 1024px) {
   .menu-secciones {
     font-size: 30px;
   }
+}
+.menu-secciones {
+  font-weight: 500;
+  color: #59633F;
+  font-family: "Manrope", sans-serif;
+  transition: color 0.3s ease;
+}
+.menu-secciones:active {
+  color: #333633;
 }
 
 main {
@@ -177,6 +215,10 @@ main {
   }
 }
 
+.imagen-publicacion {
+  max-width: 500px;
+}
+
 .fotoalvaro {
   max-width: 400px;
 }
@@ -209,25 +251,23 @@ footer {
   background-color: #59633F;
   color: white;
   font-family: "Montserrat", sans-serif;
-  transition: background-color 0.3s;
+  transition: all 0.3s ease;
 }
-.boton-propio:hover {
+.boton-propio:hover, .boton-propio:focus {
   background-color: #C49A4A;
   color: white;
-}
-.boton-propio:focus {
-  background-color: #C49A4A;
-  color: white;
+  transform: translateY(-3px);
 }
 .boton-propio:active {
   background-color: #333633;
   color: white;
+  transform: translateY(0);
 }
 
 .tarjeta-galeria {
   background-color: #c6f2b1;
   border: 2px solid #59633F;
-  transition: transform 0.3s;
+  transition: transform 0.3s ease;
 }
 .tarjeta-galeria:hover {
   transform: scale(1.03);
@@ -244,7 +284,7 @@ footer {
 
 .carousel-control-prev,
 .carousel-control-next {
-  transition: background-color 0.3s;
+  transition: background-color 0.3s ease;
 }
 .carousel-control-prev:hover,
 .carousel-control-next:hover {
@@ -254,22 +294,6 @@ footer {
 .enlace-instagram,
 .enlace-whatsapp {
   font-size: 18px;
-  font-weight: 450;
-  color: #333633;
-  font-family: "Montserrat", sans-serif;
-  transition: color 0.3s;
-}
-.enlace-instagram:hover,
-.enlace-whatsapp:hover {
-  color: #C49A4A;
-}
-.enlace-instagram:focus,
-.enlace-whatsapp:focus {
-  color: #C49A4A;
-}
-.enlace-instagram:active,
-.enlace-whatsapp:active {
-  color: #59633F;
 }
 @media (min-width: 768px) {
   .enlace-instagram,
@@ -282,4 +306,15 @@ footer {
   .enlace-whatsapp {
     font-size: 30px;
   }
+}
+.enlace-instagram,
+.enlace-whatsapp {
+  font-weight: 450;
+  color: #333633;
+  font-family: "Montserrat", sans-serif;
+  transition: color 0.3s ease;
+}
+.enlace-instagram:active,
+.enlace-whatsapp:active {
+  color: #59633F;
 }
