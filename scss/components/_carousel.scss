@@ -1,7 +1,8 @@
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
 
 .carousel {
-    max-width: 600px;
+    max-width: $espacio * 30;
     margin: 0 auto;
 }
 .carousel-indicators [data-bs-target] {
@@ -10,7 +11,7 @@
 
 .carousel-control-prev,
 .carousel-control-next {
-    transition: background-color $transicion;
+    @include transicion(background-color);
 
     &:hover {
         background-color: $color-primario;

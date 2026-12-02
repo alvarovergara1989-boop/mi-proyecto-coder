@@ -4,26 +4,17 @@
 // enlaces de instagram y whatsapp
 .enlace-instagram,
 .enlace-whatsapp {
-    font-size: 18px;
+    @include tamano-texto(18px, 22px, 30px);
     font-weight: 450;
     color: $color-texto;
     font-family: $fuente-textos;
-    transition: color $transicion;
+    @include transicion(color);
 
-    &:hover {
-        color: $color-secundario;
-    }
+    &:hover,
     &:focus {
-        color: $color-secundario;
+        @extend %texto-dorado;
     }
     &:active {
         color: $color-primario;
-    }
-
-    @include tablet {
-        font-size: 22px;
-    }
-    @include desktop {
-        font-size: 30px;
     }
 }

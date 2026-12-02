@@ -1,21 +1,21 @@
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
 
 .boton-propio {
     background-color: $color-primario;
     color: $color-blanco;
     font-family: $fuente-textos;
-    transition: background-color $transicion;
+    @include transicion(all);
 
-    &:hover {
-        background-color: $color-secundario;
-        color: $color-blanco;
-    }
+    &:hover,
     &:focus {
         background-color: $color-secundario;
         color: $color-blanco;
+        transform: translateY(-3px);
     }
     &:active {
         background-color: $color-texto;
         color: $color-blanco;
+        transform: translateY(0);
     }
 }

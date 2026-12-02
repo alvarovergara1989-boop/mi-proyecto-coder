@@ -1,10 +1,16 @@
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
 
 header {
-    padding: 10px $espacio;
+    padding: ($espacio * 0.5) $espacio;
 }
 
+// en mobile el logo es más chico para que entre al lado del botón hamburguesa
 .logo {
-    height: 80px;
+    height: 60px;
     width: auto;
+
+    @include tablet {
+        height: 80px;
+    }
 }

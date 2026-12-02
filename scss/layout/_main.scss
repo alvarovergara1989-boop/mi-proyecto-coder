@@ -47,6 +47,11 @@ main {
     }
 }
 
+// imágenes de contacto y servicios: no ocupan todo el ancho en pantallas grandes
+.imagen-publicacion {
+    max-width: $espacio * 25;
+}
+
 .fotoalvaro {
     max-width: 400px;
 

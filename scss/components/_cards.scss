@@ -1,9 +1,10 @@
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
 
 .tarjeta-galeria {
     background-color: $color-fondo;
     border: 2px solid $color-primario;
-    transition: transform $transicion;
+    @include transicion(transform);
 
     &:hover {
         transform: scale(1.03);
